@@ -1,0 +1,201 @@
+entry_id,employee,project,task,date,hours,budget_hours
+ENTRY001,EMP003,Data Analysis,Model development,2026-12-24,6,180
+ENTRY002,EMP009,Data Analysis,Frontend development,2026-12-23,9,180
+ENTRY003,EMP003,Website Development,Frontend development,2026-12-26,8,200
+ENTRY004,EMP008,Website Development,Software testing,2026-12-02,12,200
+ENTRY005,EMP008,Website Development,Backend development,2026-12-22,12,200
+ENTRY006,EMP009,Website Development,Frontend development,2026-12-19,3,200
+ENTRY007,EMP006,Website Development,Data analysis,2026-12-23,12,200
+ENTRY008,EMP006,AI Project,Model development,2026-12-28,3,250
+ENTRY009,EMP006,AI Project,Frontend development,2026-12-05,3,250
+ENTRY010,EMP010,Data Analysis,API integration,2026-12-17,2,180
+ENTRY011,EMP010,Website Development,Project documentation,2026-12-06,13,200
+ENTRY012,EMP009,Website Development,Model development,2026-12-26,7,200
+ENTRY013,EMP009,Website Development,Bug fixing,2026-12-06,8,200
+ENTRY014,EMP005,Website Development,Bug fixing,2026-12-20,12,200
+ENTRY015,EMP001,Testing,Data cleaning,2026-12-10,10,150
+ENTRY016,EMP004,Testing,Bug fixing,2026-12-20,5,150
+ENTRY017,EMP008,Testing,Data analysis,2026-12-08,3,150
+ENTRY018,EMP005,Testing,Bug fixing,2026-12-01,8,150
+ENTRY019,EMP004,AI Project,Data analysis,2026-12-08,6,250
+ENTRY020,EMP003,Data Analysis,API integration,2026-12-25,3,180
+ENTRY021,EMP002,AI Project,Model development,2026-12-07,8,250
+ENTRY022,EMP009,Website Development,Bug fixing,2026-12-02,4,200
+ENTRY023,EMP006,Website Development,Model development,2026-12-19,5,200
+ENTRY024,EMP001,AI Project,Data analysis,2026-12-14,8,250
+ENTRY025,EMP008,Website Development,Project documentation,2026-12-15,11,200
+ENTRY026,EMP008,Data Analysis,Data cleaning,2026-12-04,12,180
+ENTRY027,EMP001,Testing,Project documentation,2026-12-04,4,150
+ENTRY028,EMP006,Testing,Software testing,2026-12-16,5,150
+ENTRY029,EMP007,Data Analysis,Frontend development,2026-12-04,4,180
+ENTRY030,EMP002,Data Analysis,Software testing,2026-12-18,10,180
+ENTRY031,EMP010,Data Analysis,Database testing,2026-12-06,9,180
+ENTRY032,EMP003,Data Analysis,Data cleaning,2026-12-13,12,180
+ENTRY033,EMP003,Data Analysis,Software testing,2026-12-27,14,180
+ENTRY034,EMP001,Testing,Software testing,2026-12-19,10,150
+ENTRY035,EMP002,Data Analysis,Software testing,2026-12-02,5,180
+ENTRY036,EMP009,Testing,Project documentation,2026-12-24,1,150
+ENTRY037,EMP009,AI Project,Project documentation,2026-12-11,4,250
+ENTRY038,EMP008,Website Development,Backend development,2026-12-06,5,200
+ENTRY039,EMP005,Website Development,Project documentation,2026-12-23,8,200
+ENTRY040,EMP006,Testing,Model development,2026-12-11,4,150
+ENTRY041,EMP010,Testing,Data analysis,2026-12-05,14,150
+ENTRY042,EMP010,Website Development,API integration,2026-12-27,9,200
+ENTRY043,EMP007,Testing,Data cleaning,2026-12-28,14,150
+ENTRY044,EMP006,Testing,Data cleaning,2026-12-28,13,150
+ENTRY045,EMP007,AI Project,Data cleaning,2026-12-07,12,250
+ENTRY046,EMP009,Website Development,Software testing,2026-12-15,6,200
+ENTRY047,EMP003,Website Development,Backend development,2026-12-11,11,200
+ENTRY048,EMP008,AI Project,Database testing,2026-12-11,7,250
+ENTRY049,EMP005,AI Project,Software testing,2026-12-11,12,250
+ENTRY050,EMP009,Website Development,Data cleaning,2026-12-01,4,200
+ENTRY051,EMP005,AI Project,Model development,2026-12-10,13,250
+ENTRY052,EMP001,Testing,Backend development,2026-12-19,12,150
+ENTRY053,EMP004,AI Project,Bug fixing,2026-12-14,1,250
+ENTRY054,EMP002,AI Project,API integration,2026-12-20,4,250
+ENTRY055,EMP007,Website Development,Data cleaning,2026-12-08,7,200
+ENTRY056,EMP002,Website Development,Project documentation,2026-12-12,2,200
+ENTRY057,EMP003,AI Project,Data analysis,2026-12-07,3,250
+ENTRY058,EMP008,Website Development,Backend development,2026-12-26,10,200
+ENTRY059,EMP009,Data Analysis,Database testing,2026-12-03,10,180
+ENTRY060,EMP009,AI Project,Backend development,2026-12-20,7,250
+ENTRY061,EMP001,Data Analysis,Project documentation,2026-12-16,3,180
+ENTRY062,EMP009,Website Development,Database testing,2026-12-26,3,200
+ENTRY063,EMP003,Testing,Backend development,2026-12-26,8,150
+ENTRY064,EMP004,Testing,Project documentation,2026-12-16,7,150
+ENTRY065,EMP008,Website Development,Bug fixing,2026-12-22,6,200
+ENTRY066,EMP002,Testing,Data analysis,2026-12-10,4,150
+ENTRY067,EMP004,Website Development,Data cleaning,2026-12-26,7,200
+ENTRY068,EMP006,Testing,Frontend development,2026-12-06,5,150
+ENTRY069,EMP004,Website Development,API integration,2026-12-21,4,200
+ENTRY070,EMP010,Data Analysis,Backend development,2026-12-27,10,180
+ENTRY071,EMP010,Data Analysis,Database testing,2026-12-01,1,180
+ENTRY072,EMP004,Testing,Bug fixing,2026-12-05,5,150
+ENTRY073,EMP005,Data Analysis,Frontend development,2026-12-16,2,180
+ENTRY074,EMP010,AI Project,Data cleaning,2026-12-16,3,250
+ENTRY075,EMP001,AI Project,Backend development,2026-12-25,9,250
+ENTRY076,EMP009,Testing,Bug fixing,2026-12-05,9,150
+ENTRY077,EMP003,Data Analysis,Data cleaning,2026-12-24,3,180
+ENTRY078,EMP009,Data Analysis,Data analysis,2026-12-01,1,180
+ENTRY079,EMP006,Website Development,Backend development,2026-12-14,12,200
+ENTRY080,EMP008,Data Analysis,Project documentation,2026-12-19,8,180
+ENTRY081,EMP008,Data Analysis,Data cleaning,2026-12-23,1,180
+ENTRY082,EMP003,AI Project,Data analysis,2026-12-07,14,250
+ENTRY083,EMP010,Testing,API integration,2026-12-18,7,150
+ENTRY084,EMP006,Testing,Project documentation,2026-12-25,5,150
+ENTRY085,EMP008,Website Development,Data cleaning,2026-12-08,6,200
+ENTRY086,EMP005,Data Analysis,Backend development,2026-12-04,7,180
+ENTRY087,EMP008,Website Development,Bug fixing,2026-12-14,5,200
+ENTRY088,EMP010,Testing,Backend development,2026-12-02,1,150
+ENTRY089,EMP007,Website Development,Bug fixing,2026-12-08,3,200
+ENTRY090,EMP001,Website Development,Model development,2026-12-08,10,200
+ENTRY091,EMP007,Website Development,Database testing,2026-12-11,6,200
+ENTRY092,EMP009,Website Development,Frontend development,2026-12-25,14,200
+ENTRY093,EMP005,Website Development,Backend development,2026-12-04,9,200
+ENTRY094,EMP003,Data Analysis,Data analysis,2026-12-13,8,180
+ENTRY095,EMP007,AI Project,Software testing,2026-12-27,12,250
+ENTRY096,EMP002,Data Analysis,Database testing,2026-12-13,7,180
+ENTRY097,EMP006,AI Project,Database testing,2026-12-01,13,250
+ENTRY098,EMP003,AI Project,Data cleaning,2026-12-20,1,250
+ENTRY099,EMP003,Data Analysis,Bug fixing,2026-12-20,3,180
+ENTRY100,EMP009,Website Development,Frontend development,2026-12-03,11,200
+ENTRY101,EMP008,Website Development,API integration,2026-12-19,3,200
+ENTRY102,EMP003,Data Analysis,Database testing,2026-12-11,2,180
+ENTRY103,EMP003,Website Development,Data analysis,2026-12-11,9,200
+ENTRY104,EMP002,Testing,API integration,2026-12-15,9,150
+ENTRY105,EMP007,Testing,Bug fixing,2026-12-09,14,150
+ENTRY106,EMP005,Testing,Software testing,2026-12-02,8,150
+ENTRY107,EMP006,Testing,Database testing,2026-12-07,8,150
+ENTRY108,EMP009,Testing,Data cleaning,2026-12-22,2,150
+ENTRY109,EMP003,Testing,Data cleaning,2026-12-03,14,150
+ENTRY110,EMP010,Testing,Database testing,2026-12-07,1,150
+ENTRY111,EMP005,AI Project,API integration,2026-12-21,12,250
+ENTRY112,EMP010,Data Analysis,Model development,2026-12-23,11,180
+ENTRY113,EMP007,Website Development,Bug fixing,2026-12-10,7,200
+ENTRY114,EMP001,Data Analysis,Project documentation,2026-12-22,4,180
+ENTRY115,EMP001,AI Project,Frontend development,2026-12-18,8,250
+ENTRY116,EMP010,AI Project,Data analysis,2026-12-21,8,250
+ENTRY117,EMP005,Testing,Data analysis,2026-12-18,12,150
+ENTRY118,EMP006,AI Project,Software testing,2026-12-14,12,250
+ENTRY119,EMP009,Website Development,Data cleaning,2026-12-09,9,200
+ENTRY120,EMP010,AI Project,Software testing,2026-12-08,7,250
+ENTRY121,EMP002,Data Analysis,Backend development,2026-12-09,13,180
+ENTRY122,EMP008,AI Project,Database testing,2026-12-20,5,250
+ENTRY123,EMP003,Website Development,API integration,2026-12-21,14,200
+ENTRY124,EMP004,Website Development,Software testing,2026-12-04,12,200
+ENTRY125,EMP004,Testing,Project documentation,2026-12-12,9,150
+ENTRY126,EMP002,Website Development,Backend development,2026-12-13,14,200
+ENTRY127,EMP001,Data Analysis,Model development,2026-12-15,2,180
+ENTRY128,EMP008,Data Analysis,Software testing,2026-12-23,6,180
+ENTRY129,EMP008,Testing,Backend development,2026-12-05,8,150
+ENTRY130,EMP006,Testing,Data analysis,2026-12-16,13,150
+ENTRY131,EMP002,Data Analysis,API integration,2026-12-05,6,180
+ENTRY132,EMP004,Testing,Database testing,2026-12-21,14,150
+ENTRY133,EMP006,Data Analysis,Frontend development,2026-12-17,11,180
+ENTRY134,EMP006,Testing,API integration,2026-12-27,5,150
+ENTRY135,EMP002,AI Project,API integration,2026-12-25,3,250
+ENTRY136,EMP003,Data Analysis,Project documentation,2026-12-17,7,180
+ENTRY137,EMP010,Website Development,Bug fixing,2026-12-22,7,200
+ENTRY138,EMP010,Website Development,Data cleaning,2026-12-15,4,200
+ENTRY139,EMP001,Website Development,Frontend development,2026-12-07,9,200
+ENTRY140,EMP001,Website Development,Data analysis,2026-12-23,12,200
+ENTRY141,EMP001,Testing,Database testing,2026-12-23,2,150
+ENTRY142,EMP006,Data Analysis,Software testing,2026-12-08,10,180
+ENTRY143,EMP002,Website Development,Data cleaning,2026-12-17,8,200
+ENTRY144,EMP001,AI Project,Software testing,2026-12-13,4,250
+ENTRY145,EMP008,Website Development,Model development,2026-12-20,7,200
+ENTRY146,EMP004,AI Project,Data analysis,2026-12-09,6,250
+ENTRY147,EMP004,Testing,Model development,2026-12-02,6,150
+ENTRY148,EMP004,Website Development,Software testing,2026-12-11,12,200
+ENTRY149,EMP001,Website Development,Frontend development,2026-12-25,12,200
+ENTRY150,EMP002,AI Project,Frontend development,2026-12-17,2,250
+ENTRY151,EMP007,Data Analysis,Software testing,2026-12-08,4,180
+ENTRY152,EMP005,Website Development,Software testing,2026-12-18,1,200
+ENTRY153,EMP002,Testing,API integration,2026-12-10,9,150
+ENTRY154,EMP003,Website Development,API integration,2026-12-21,4,200
+ENTRY155,EMP003,Website Development,Frontend development,2026-12-27,9,200
+ENTRY156,EMP002,AI Project,Project documentation,2026-12-09,1,250
+ENTRY157,EMP001,AI Project,API integration,2026-12-16,11,250
+ENTRY158,EMP004,Testing,Software testing,2026-12-02,10,150
+ENTRY159,EMP009,Testing,Data analysis,2026-12-16,8,150
+ENTRY160,EMP001,Testing,Data cleaning,2026-12-07,11,150
+ENTRY161,EMP007,AI Project,Backend development,2026-12-26,12,250
+ENTRY162,EMP006,Data Analysis,Data cleaning,2026-12-22,5,180
+ENTRY163,EMP009,Data Analysis,Backend development,2026-12-11,10,180
+ENTRY164,EMP007,AI Project,Frontend development,2026-12-28,10,250
+ENTRY165,EMP003,Testing,Frontend development,2026-12-02,1,150
+ENTRY166,EMP003,AI Project,Frontend development,2026-12-12,6,250
+ENTRY167,EMP009,Data Analysis,Data cleaning,2026-12-09,7,180
+ENTRY168,EMP002,Data Analysis,Model development,2026-12-06,10,180
+ENTRY169,EMP009,Data Analysis,Database testing,2026-12-10,13,180
+ENTRY170,EMP009,AI Project,Software testing,2026-12-11,7,250
+ENTRY171,EMP010,Data Analysis,API integration,2026-12-08,4,180
+ENTRY172,EMP002,Website Development,Frontend development,2026-12-21,2,200
+ENTRY173,EMP003,Testing,Model development,2026-12-08,10,150
+ENTRY174,EMP010,Data Analysis,Backend development,2026-12-17,10,180
+ENTRY175,EMP007,AI Project,Data cleaning,2026-12-08,9,250
+ENTRY176,EMP010,AI Project,Backend development,2026-12-10,3,250
+ENTRY177,EMP002,Data Analysis,Data cleaning,2026-12-09,11,180
+ENTRY178,EMP009,Testing,API integration,2026-12-17,10,150
+ENTRY179,EMP003,Testing,Model development,2026-12-25,8,150
+ENTRY180,EMP010,Testing,API integration,2026-12-21,5,150
+ENTRY181,EMP001,Testing,Data analysis,2026-12-06,2,150
+ENTRY182,EMP007,AI Project,Data analysis,2026-12-13,11,250
+ENTRY183,EMP002,Website Development,Model development,2026-12-18,9,200
+ENTRY184,EMP002,Testing,Model development,2026-12-08,4,150
+ENTRY185,EMP010,AI Project,API integration,2026-12-05,12,250
+ENTRY186,EMP005,Data Analysis,Project documentation,2026-12-27,2,180
+ENTRY187,EMP004,AI Project,Project documentation,2026-12-26,12,250
+ENTRY188,EMP004,Data Analysis,Project documentation,2026-12-25,1,180
+ENTRY189,EMP003,AI Project,Backend development,2026-12-05,13,250
+ENTRY190,EMP004,Website Development,Project documentation,2026-12-21,6,200
+ENTRY191,EMP001,Testing,Bug fixing,2026-12-27,7,150
+ENTRY192,EMP002,Testing,Project documentation,2026-12-18,2,150
+ENTRY193,EMP004,Testing,API integration,2026-12-08,12,150
+ENTRY194,EMP004,Testing,Backend development,2026-12-27,8,150
+ENTRY195,EMP005,AI Project,Database testing,2026-12-21,9,250
+ENTRY196,EMP006,AI Project,Model development,2026-12-08,2,250
+ENTRY197,EMP004,Website Development,Backend development,2026-12-14,3,200
+ENTRY198,EMP009,Testing,Model development,2026-12-21,3,150
+ENTRY199,EMP001,Website Development,Software testing,2026-12-24,7,200
+ENTRY200,EMP005,Data Analysis,Software testing,2026-12-03,5,180

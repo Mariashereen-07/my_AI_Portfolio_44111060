@@ -1,0 +1,4 @@
+entry_id,employee,project,task,date,hours,budget_hours,status
+1,Arun,AI Project,Testing,2026-12-10,8,40,Submitted
+1,Arun,AI Project,Testing,2026-12-10,8,40,Submitted
+2,Priya,Web Project,Design,2026-12-11,6,30,Approved
