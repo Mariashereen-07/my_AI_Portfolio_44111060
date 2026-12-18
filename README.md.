@@ -1,0 +1,49 @@
+My AI Portfolio
+
+Name: G.Mariashereen
+Course: Computer Science and Engineering (CSE)
+
+Skills Learned
+
+- Python
+- Prompt Engineering
+- Generative AI
+- Streamlit
+- Pandas
+- GitHub
+
+Individual AI Mini-Project
+
+AI-59 – Time Sheet Status Reporter
+
+Problem: Managing and checking employee timesheets manually takes time.
+
+Solution: This application allows users to upload CSV timesheets, validates the data, displays status summaries and generates AI-assisted insights.
+
+Technologies Used: Python, Streamlit, Pandas, Groq AI.
+
+Live Project
+
+"Click here to open Time Sheet Status Reporter" (https://myaiportfolio44111060-kcwupere6ys2pyf2ygghxr.streamlit.app/)
+
+Project Features
+
+- Upload CSV timesheet files.
+- Validate uploaded data.
+- Identify missing or invalid values.
+- Display Submitted, Pending, Approved and Rejected status summaries.
+- Generate AI-assisted reports.
+
+Testing
+
+Test files include valid, blank, empty, duplicate, invalid and missing-employee CSV files.
+
+Responsible AI
+
+- AI-generated insights should be checked before use.
+- Personal employee information should be protected.
+- API keys must be stored securely.
+
+Conclusion
+
+This project helped me learn how to build and deploy an AI-powered application using Python and Streamlit.
