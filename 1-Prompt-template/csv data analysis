@@ -1,0 +1,36 @@
+Prompt 3 – CSV Data Analysis
+
+Weak Prompt
+
+Analyze this CSV file and tell me about the data.
+
+Improved Prompt
+
+Role: Act as an experienced Data Analyst.
+
+Task: Analyze the uploaded CSV file and explain the important information in simple English.
+
+Context: I am a beginner learning data analysis. Assume I have basic knowledge of computers but limited knowledge of data analysis.
+
+Instructions:
+
+1. Identify the columns and number of records.
+2. Calculate important statistics such as total, average, minimum and maximum.
+3. Identify missing or duplicate values.
+4. Find important patterns and trends.
+5. Explain the results using simple English.
+6. Suggest useful improvements based on the analysis.
+7. Never invent results. Use only the uploaded data.
+
+Output Format:
+
+- Dataset overview
+- Important statistics
+- Data quality issues
+- Key observations
+- Recommendations
+- Final summary
+
+Expected Result
+
+A clear and beginner-friendly analysis of the uploaded CSV file.
