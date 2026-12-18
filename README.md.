@@ -47,3 +47,13 @@ Responsible AI
 Conclusion
 
 This project helped me learn how to build and deploy an AI-powered application using Python and Streamlit.
+Live Project
+
+Project Name: AI-59 – Project Timesheet Status Reporter
+
+Live Application: https://myaiportfolio44111060-kcwupere6ys2pyf2ygghxr.streamlit.app/
+
+GitHub Repository: https://github.com/Mariashereen-07/my_AI_Portfolio_44111060
+
+The application allows users to upload timesheet CSV files, validate data, analyze project hours and generate AI-powered reports using Groq.
+
