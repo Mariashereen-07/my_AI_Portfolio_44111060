@@ -1,0 +1,34 @@
+Prompt 4 – Email Writing Assistant
+
+Weak Prompt
+
+Write an email to my professor asking for leave.
+
+Improved Prompt
+
+Role: Act as a professional email writing assistant.
+
+Task: Write a polite and professional email requesting leave from my college professor.
+
+Context: I am a college student who needs to request leave for a personal reason.
+
+Instructions:
+
+1. Use simple and professional English.
+2. Include a suitable subject line.
+3. Start with a respectful greeting.
+4. Clearly explain the leave request.
+5. Mention the leave dates using the information provided.
+6. End with a polite thank-you message.
+7. Do not invent personal details.
+
+Output Format:
+
+- Email subject
+- Greeting
+- Email body
+- Closing
+
+Expected Result
+
+A clear, polite, and professional leave-request email.
